@@ -1,0 +1,26 @@
+[gd_scene load_steps=7 format=3 uid="uid://hi0jbt86tfjh"]
+
+[ext_resource type="Script" uid="uid://b86o35mb7vmcj" path="res://audio/music_manager.gd" id="1_1826a"]
+[ext_resource type="AudioStream" uid="uid://vv7em2fbowda" path="res://audio/bgm.mp3" id="2_8vo66"]
+[ext_resource type="AudioStream" uid="uid://kcmulc437qp0" path="res://audio/gameover.mp3" id="3_t7ws8"]
+[ext_resource type="AudioStream" uid="uid://dvl5qo31vr3ow" path="res://audio/pickup.mp3" id="4_jh75p"]
+[ext_resource type="AudioStream" uid="uid://dxete0w30y3ip" path="res://audio/hurt.mp3" id="4_rrdms"]
+[ext_resource type="AudioStream" uid="uid://be7jb3pmw8wvu" path="res://audio/shockwave-105526.mp3" id="6_rrdms"]
+
+[node name="MusicManager" type="Node2D"]
+script = ExtResource("1_1826a")
+
+[node name="Bgm" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_8vo66")
+
+[node name="Gameover" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_t7ws8")
+
+[node name="Hurt" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_rrdms")
+
+[node name="Pickup" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("4_jh75p")
+
+[node name="Magic" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("6_rrdms")
